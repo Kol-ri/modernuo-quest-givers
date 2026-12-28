@@ -1,0 +1,98 @@
+[
+  {
+    "$type": "Spawner",
+    "guid": "b208f4f8-e3f6-4514-8110-dbb985981202",
+    "name": "Quest giver: Arielle",
+    "location": [1560, 1182, -27],
+    "map": "Ilshenar",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Arielle", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "50b0cfd4-8537-4e5e-93a5-055c50f4d0d8",
+    "name": "Quest giver: ABauble",
+    "location": [1583, 1221, -11],
+    "map": "Ilshenar",
+    "count": 6,
+    "minDelay": "00:00:05",
+    "maxDelay": "00:00:30",
+    "team": 0,
+    "spawnBounds": { "x1": 1581, "y1": 1216, "z1": -15, "x2": 1585, "y2": 1227, "z2": -9 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "ABauble", "maxCount": 6, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "5c33a098-9fcd-4ba9-9a26-ecf017524c4b",
+    "name": "Quest giver: Lissbet",
+    "location": [1568, 1040, -7],
+    "map": "Ilshenar",
+    "count": 1,
+    "minDelay": "00:00:10",
+    "maxDelay": "00:00:30",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Lissbet", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "17a326ec-c9b5-42c3-ba4b-8072f9e71486",
+    "name": "Quest giver: GrandpaCharley",
+    "location": [1322, 1331, -14],
+    "map": "Ilshenar",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 8,
+    "walkingRange": 8,
+    "entries": [
+      { "name": "GrandpaCharley", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "8cb57746-3cbd-45a5-9b67-5d5289381d13",
+    "name": "Quest giver: Jelrice",
+    "location": [1176, 1196, -25],
+    "map": "Ilshenar",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Jelrice", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "467eaf5c-80f6-4ea8-9425-cecd042ed370",
+    "name": "Quest giver: Yorus",
+    "location": [1389, 423, -24],
+    "map": "Ilshenar",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Yorus", "maxCount": 1, "probability": 100 }
+    ]
+  }
+]

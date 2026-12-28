@@ -1,0 +1,1874 @@
+[
+  {
+    "$type": "Spawner",
+    "guid": "0f0b2509-e8f3-4517-9b01-795b7d351635",
+    "name": "Quest giver: Ben",
+    "location": [2467, 402, 15],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 3,
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Ben", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "0920f3da-ce2c-4ffa-bfc8-51581cd12523",
+    "name": "Quest giver: Frederic",
+    "location": [2415, 887, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Frederic", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "b5dbe6db-691d-4ad0-b9f8-e0d1ece303d8",
+    "name": "Quest giver: Leon",
+    "location": [2918, 851, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 3,
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Leon", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "42d25c76-7b86-4491-b564-666628ba235b",
+    "name": "Quest giver: Andros",
+    "location": [2531, 581, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 3,
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Andros", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "244ec2af-11bc-4d3e-a685-9f42d783ecc7",
+    "name": "Quest giver: Jamal",
+    "location": [559, 1651, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Jamal", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "343b6aed-79dd-4e45-b74c-e09fe2cf7f2f",
+    "name": "Quest giver: Iosep",
+    "location": [1354, 3755, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 2,
+    "walkingRange": 2,
+    "entries": [
+      { "name": "Iosep", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "f272aaf0-0344-4dc4-8fe1-d8594af0d374",
+    "name": "Quest giver: Aurelia",
+    "location": [1459, 3795, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Aurelia", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "91a0d497-ac66-4153-b392-a14c56906d06",
+    "name": "Quest giver: SkeletonOfSzandor",
+    "location": [1277, 3731, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 1275, "y1": 3729, "z1": -2, "x2": 1280, "y2": 3734, "z2": 6 },
+    "walkingRange": 2,
+    "entries": [
+      { "name": "SkeletonOfSzandor", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "c4c89fcb-194e-409d-970a-21b688950303",
+    "name": "Quest giver: Saril",
+    "location": [7075, 376, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Saril", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "f4b6c260-cf1e-47ac-9148-d1564f0c9800",
+    "name": "Quest giver: Cailla",
+    "location": [7075, 377, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Cailla", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "2dfd6155-be2d-4214-8ec7-ceb2a8e55c46",
+    "name": "Quest giver: Tamm",
+    "location": [7075, 378, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Tamm", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "ca3257db-34f9-46c9-a27c-ce6ce472dda1",
+    "name": "Quest giver: Landy",
+    "location": [7089, 390, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 7086, "y1": 387, "z1": -1, "x2": 7093, "y2": 394, "z2": 3 },
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Landy", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "f5f767da-a7b5-4252-99fd-27e771fd8620",
+    "name": "Quest giver: Alejaha",
+    "location": [7043, 387, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Alejaha", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "eeaeec68-bdf5-4e18-a032-07d5ad65ce8b",
+    "name": "Quest giver: Mielan",
+    "location": [7064, 351, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 3,
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Mielan", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "87b8b72f-1450-475b-8ead-77a4528486bb",
+    "name": "Quest giver: Ciala",
+    "location": [7031, 411, 7],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Ciala", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "3458e713-0d97-4503-ade0-6fd7f925c434",
+    "name": "Quest giver: Aniel",
+    "location": [7034, 412, 6],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Aniel", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "51474d25-3536-41e2-baec-23f1e394db0a",
+    "name": "Quest giver: Aulan",
+    "location": [6986, 340, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Aulan", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "c798470e-3210-4300-b4ea-6a6edd429afc",
+    "name": "Quest giver: Brinnae",
+    "location": [6996, 351, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Brinnae", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "466c545c-76f5-49c2-b8b2-16a522a3e52d",
+    "name": "Quest giver: Caelas",
+    "location": [7039, 390, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Caelas", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "15cb808a-e156-4551-b2c5-3c232c98ae05",
+    "name": "Quest giver: Clehin",
+    "location": [7092, 390, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 7088, "y1": 386, "z1": -1, "x2": 7097, "y2": 395, "z2": 3 },
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Clehin", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "f4d0bc87-7036-46ca-8554-88d49c07734b",
+    "name": "Quest giver: Cloorne",
+    "location": [7010, 364, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Cloorne", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "62b8f543-7e9d-445a-ac19-c6210ab39795",
+    "name": "Quest giver: Salaenih",
+    "location": [7009, 362, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Salaenih", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "2687d287-fae8-4a46-90db-b9f8f8b63087",
+    "name": "Quest giver: Vilo",
+    "location": [7029, 377, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Vilo", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "ec8a7019-a638-4c28-8c2e-4e5674431fd6",
+    "name": "Quest giver: Tholef",
+    "location": [6986, 386, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 3,
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Tholef", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "e1217606-69b4-4c04-be0c-6e1b518d561f",
+    "name": "Quest giver: Tillanil",
+    "location": [6987, 388, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Tillanil", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "2083a5eb-b4e1-4ff5-9d46-fc5a6f970165",
+    "name": "Quest giver: Waelian",
+    "location": [6996, 381, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Waelian", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "30ead5f4-3f9f-4d58-b046-60a707142e39",
+    "name": "Quest giver: Sleen",
+    "location": [6997, 381, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Sleen", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "94071b21-0d25-4e70-b418-b3077a1ae8a4",
+    "name": "Quest giver: Unoelil",
+    "location": [7010, 388, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Unoelil", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "7751c446-dda6-4a67-9e8f-4be0f104f735",
+    "name": "Quest giver: Anolly",
+    "location": [7009, 388, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Anolly", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "758da0c1-bb71-4103-9fc8-18cc92db3066",
+    "name": "Quest giver: Jusae",
+    "location": [7042, 377, 2],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Jusae", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "f0f69775-f97e-4303-8ec5-ba026bac2166",
+    "name": "Quest giver: Cillitha",
+    "location": [7043, 377, 2],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Cillitha", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "49cfff57-0a8d-4889-94ce-df31d90b4acc",
+    "name": "Quest giver: Lohn",
+    "location": [7062, 410, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Lohn", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "9be23af9-e4fd-4cce-bf8a-1a5cdd968cb0",
+    "name": "Quest giver: Olla",
+    "location": [7064, 410, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Olla", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "cf86e331-d388-48d7-b322-302a4e3caee2",
+    "name": "Quest giver: Thallary",
+    "location": [7032, 439, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Thallary", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "5226d8f2-af57-46c4-aa4c-f6b8dd22a904",
+    "name": "Quest giver: Ahie",
+    "location": [7033, 440, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Ahie", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "72f3b9de-ebb7-451b-9df2-eba434d619f3",
+    "name": "Quest giver: LorekeeperNillaen",
+    "location": [7061, 370, 14],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "LorekeeperNillaen", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "343a2df1-fd0e-4ae0-ab0b-003d2ff2205b",
+    "name": "Quest giver: LorekeeperRyal",
+    "location": [7009, 375, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "LorekeeperRyal", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "a603a009-36ca-4253-bc17-e2adf317b7f0",
+    "name": "Quest giver: Braen",
+    "location": [7081, 366, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Braen", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "d4aa5e3b-29cc-4111-a85c-81ae2182944c",
+    "name": "Quest giver: ElderAcob",
+    "location": [7037, 387, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "ElderAcob", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "548ba612-73d7-4b3f-8dc5-426b403064c0",
+    "name": "Quest giver: LorekeeperCalendor",
+    "location": [7062, 370, 14],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "LorekeeperCalendor", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "b753e713-217d-4f10-a0c5-c98ff07d0970",
+    "name": "Quest giver: LorekeeperSiarra",
+    "location": [7051, 339, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "LorekeeperSiarra", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "3f22fc8f-96df-4687-bd1f-6a4f5911897d",
+    "name": "Quest giver: Darius",
+    "location": [4311, 948, 10],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 4309, "y1": 946, "z1": 8, "x2": 4314, "y2": 951, "z2": 13 },
+    "walkingRange": 2,
+    "entries": [
+      { "name": "Darius", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "2866a9b1-1943-4d6e-93b7-e6fafa75af8d",
+    "name": "Quest giver: MaulTheBear",
+    "location": [1730, 257, 16],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "MaulTheBear", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "8d0ee04a-bc4c-4bc2-bf4a-77c0436a974b",
+    "name": "Quest giver: Strongroot",
+    "location": [597, 1744, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Strongroot", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "6018efc2-5eaa-49f1-9ef4-fffb5ca3c340",
+    "name": "Quest giver: SapOfSosaria",
+    "location": [755, 1018, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:00:30",
+    "maxDelay": "00:02:00",
+    "team": 0,
+    "spawnBounds": { "x1": 749, "y1": 1015, "z1": -1, "x2": 761, "y2": 1022, "z2": 3 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "SapOfSosaria", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "6905e2c4-543c-4470-8640-5a46d2152a1e",
+    "name": "Quest giver: Enigma",
+    "location": [1828, 961, 7],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Enigma", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "9bef5e49-f0bc-4852-8afe-c87e52a414ab",
+    "name": "Quest giver: Bravehorn",
+    "location": [1193, 2467, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:00:30",
+    "maxDelay": "00:01:30",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Bravehorn", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "12e246c7-8cde-4425-a471-6d9156b03b1f",
+    "name": "Quest giver: BravehornsMate",
+    "location": [1192, 2467, 0],
+    "map": "Trammel",
+    "count": 5,
+    "minDelay": "00:00:20",
+    "maxDelay": "00:00:30",
+    "team": 0,
+    "homeRange": 8,
+    "walkingRange": 8,
+    "entries": [
+      { "name": "BravehornsMate", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "d528954f-7857-4bbf-9981-c645d2f858cd",
+    "name": "Quest giver: Huntsman",
+    "location": [1676, 593, 16],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Huntsman", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "c54e5475-170b-4274-90db-d0fdf3419678",
+    "name": "Quest giver: TimberWolf",
+    "location": [1671, 592, 16],
+    "map": "Trammel",
+    "count": 5,
+    "minDelay": "00:00:05",
+    "maxDelay": "00:00:15",
+    "team": 0,
+    "homeRange": 10,
+    "walkingRange": 10,
+    "entries": [
+      { "name": "TimberWolf", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "edf11227-7a63-4abb-9168-624861ac378d",
+    "name": "Quest giver: Nedrick",
+    "location": [2958, 3466, 15],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Nedrick", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "00c53e7a-6023-470e-b00c-6f09d8e3a3a6",
+    "name": "Quest giver: Sledge",
+    "location": [2673, 2129, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Sledge", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "a2ed398d-3073-4079-bd34-582ee55e92b8",
+    "name": "Quest giver: Patricus",
+    "location": [3007, 823, -2],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Patricus", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "9b95c81c-ef10-41a9-bffd-ae91563a2f46",
+    "name": "Quest giver: Belulah",
+    "location": [3782, 1266, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 3777, "y1": 1261, "z1": -2, "x2": 3788, "y2": 1272, "z2": 6 },
+    "walkingRange": 5,
+    "entries": [
+      { "name": "Belulah", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "f77da28d-9469-4462-b8f8-d2ae7f95255a",
+    "name": "Quest giver: Evan",
+    "location": [1486, 1706, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Evan", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "0c8bc3bb-1833-4cdb-96d8-83b06f0781b4",
+    "name": "Quest giver: Regina",
+    "location": [1362, 1622, 50],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Regina", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "ade4c752-b797-49cf-a796-b32e97818853",
+    "name": "Quest giver: Aelorn",
+    "location": [3528, 2516, 45],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 3526, "y1": 2514, "z1": 44, "x2": 3531, "y2": 2519, "z2": 47 },
+    "walkingRange": 2,
+    "entries": [
+      { "name": "Aelorn", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "c7a1ec70-6f98-4aee-880e-b67dec32e106",
+    "name": "Quest giver: Dimethro",
+    "location": [3528, 2520, 25],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Dimethro", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "d5c13360-1139-48fe-a697-426ccb306c52",
+    "name": "Quest giver: Churchill",
+    "location": [3531, 2531, 20],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Churchill", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "12de1cc4-f450-4c07-8823-dbd00374a221",
+    "name": "Quest giver: Robyn",
+    "location": [3535, 2531, 20],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Robyn", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "b73cb193-2716-4a37-881a-a07ae12752c7",
+    "name": "Quest giver: Recaro",
+    "location": [3536, 2534, 20],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Recaro", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "a8476ebc-96d4-4266-bef7-f449e5c99dcc",
+    "name": "Quest giver: AldenArmstrong",
+    "location": [3535, 2538, 20],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "AldenArmstrong", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "3dfd3cd6-4ac8-4e41-8654-f6c1d0a0eeda",
+    "name": "Quest giver: Jockles",
+    "location": [3535, 2544, 20],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Jockles", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "357a6ca9-664d-4e37-b6a1-687e0db45c06",
+    "name": "Quest giver: TylAriadne",
+    "location": [3525, 2556, 20],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "TylAriadne", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "b376a4a6-8692-457e-8033-160a2de0cf1e",
+    "name": "Quest giver: Alefian",
+    "location": [3473, 2497, 72],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Alefian", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "c925ca00-6087-4671-9eec-93c680a8dc21",
+    "name": "Quest giver: Gustar",
+    "location": [3474, 2492, 91],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Gustar", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "59971f18-c6e0-4d40-a595-b17eadc01d58",
+    "name": "Quest giver: Jillian",
+    "location": [3465, 2490, 71],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Jillian", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "23af1bdc-3de1-4ef2-9297-14e1206d3dc2",
+    "name": "Quest giver: Kaelynna",
+    "location": [3486, 2491, 52],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Kaelynna", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "6794c2b9-a165-4c1d-b3a9-a629af0b83c5",
+    "name": "Quest giver: Mithneral",
+    "location": [3485, 2491, 71],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Mithneral", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "ab08e4c0-8b76-4070-be4d-7c98f6917901",
+    "name": "Quest giver: AmeliaYoungstone",
+    "location": [3459, 2529, 53],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "AmeliaYoungstone", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "b7adeb6f-3560-4a87-a3b3-6e02a5c0c548",
+    "name": "Quest giver: AndreasVesalius",
+    "location": [3457, 2550, 35],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "AndreasVesalius", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "5c5dc891-21fb-43b0-b89c-0c27eeaa6bea",
+    "name": "Quest giver: Avicenna",
+    "location": [3464, 2558, 35],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Avicenna", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "e7143c72-1e16-41f7-8112-9a644b9851f6",
+    "name": "Quest giver: SarsmeaSmythe",
+    "location": [3492, 2577, 15],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "SarsmeaSmythe", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "a96d2a80-c6c0-470c-b2db-a41dd61eef7b",
+    "name": "Quest giver: Ryuichi",
+    "location": [3422, 2520, 21],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Ryuichi", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "507f3c12-6a5f-43d7-8d8c-b5f84959726e",
+    "name": "Quest giver: Chiyo",
+    "location": [3420, 2516, 21],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Chiyo", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "b036544c-2969-4059-9303-425bd5212bba",
+    "name": "Quest giver: Jun",
+    "location": [3422, 2516, 21],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Jun", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "165849f5-4338-4129-a831-c0375d0d9937",
+    "name": "Quest giver: Walker",
+    "location": [3429, 2518, 19],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Walker", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "aaaa7538-7d56-4784-8e24-8fe115f7d056",
+    "name": "Quest giver: Hamato",
+    "location": [3493, 2414, 55],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Hamato", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "2205091f-187a-4469-986b-48ee500d3c65",
+    "name": "Quest giver: Mulcivikh",
+    "location": [3548, 2456, 15],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Mulcivikh", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "9078c1ca-b1a3-4bce-99fb-12289c733ba4",
+    "name": "Quest giver: Morganna",
+    "location": [3547, 2463, 15],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Morganna", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "719a6652-d73c-4240-b586-bdf967ec2331",
+    "name": "Quest giver: JacobWaltz",
+    "location": [3504, 2741, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "JacobWaltz", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "e27b9763-5adc-446f-8166-e64377f85741",
+    "name": "Quest giver: GeorgeHephaestus",
+    "location": [3471, 2542, 36],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "GeorgeHephaestus", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "e72176d6-f0f6-47bb-bfbf-0930f5f940c1",
+    "name": "Quest giver: Andric",
+    "location": [3742, 2582, 40],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Andric", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "863aa8c6-d260-4340-acf5-bdfbc1c78b0c",
+    "name": "Quest giver: Kashiel",
+    "location": [3744, 2586, 40],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Kashiel", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "d2282f2e-3f41-40e9-b7c9-81fe558b55dd",
+    "name": "Quest giver: Asandos",
+    "location": [3505, 2513, 27],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Asandos", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "a5fdecba-76c9-46e3-ab39-566ceb9e3a06",
+    "name": "Quest giver: Clairesse",
+    "location": [3492, 2546, 20],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Clairesse", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "91e1becd-1053-4428-a3b7-5027b8cb828f",
+    "name": "Quest giver: Gervis",
+    "location": [3505, 2749, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Gervis", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "91da17c7-75a3-4f1a-abc5-024e71e39e5c",
+    "name": "Quest giver: Mugg",
+    "location": [3507, 2747, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Mugg", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "e5f879f6-2d98-4d2d-8ae6-63f68d885e64",
+    "name": "Quest giver: Lowel",
+    "location": [3443, 2643, 28],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 3442, "y1": 2642, "z1": 26, "x2": 3445, "y2": 2645, "z2": 31 },
+    "walkingRange": 1,
+    "entries": [
+      { "name": "Lowel", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "31660754-4a49-4af3-abdf-b948c405d80d",
+    "name": "Quest giver: Lyle",
+    "location": [3503, 2584, 14],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Lyle", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "5ba8c3d4-c6a7-423c-a733-e31ddf967a09",
+    "name": "Quest giver: Nibbet",
+    "location": [3459, 2525, 53],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Nibbet", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "73f9076b-6783-45ae-9c48-b7520c27fc3b",
+    "name": "Quest giver: Norton",
+    "location": [3502, 2603, 1],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Norton", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "cb8345cb-5eb7-40f2-ae68-9aa578fe0ea1",
+    "name": "Quest giver: Sadrah",
+    "location": [3742, 2731, 7],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Sadrah", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "a20dffc5-6f43-45c0-9b56-fbfcd9d3267c",
+    "name": "Quest giver: Hargrove",
+    "location": [3445, 2633, 28],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Hargrove", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "ff501da9-7e93-4e50-968f-af5e41a5b31c",
+    "name": "Quest giver: Beotham",
+    "location": [6285, 114, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Beotham", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "aa1c96df-a77c-4c91-83bf-3541125564b6",
+    "name": "Quest giver: Danoel",
+    "location": [6282, 116, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Danoel", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "f4f554e8-aa43-4f7c-8fbc-c94955612ead",
+    "name": "Quest giver: Tallinin",
+    "location": [6279, 122, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Tallinin", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "6eba67ec-ff29-4df7-ad87-a13ca0642b52",
+    "name": "Quest giver: Tiana",
+    "location": [6257, 112, -10],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Tiana", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "a3c3d057-cb6e-424f-bfc9-e829484145ea",
+    "name": "Quest giver: LorekeeperOolua",
+    "location": [6250, 124, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "LorekeeperOolua", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "63653901-1be5-495a-b4dd-5c2c5bdb6ea9",
+    "name": "Quest giver: LorekeeperRollarn",
+    "location": [6244, 110, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "LorekeeperRollarn", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "ae4140ed-b727-42b7-8890-497553f831f7",
+    "name": "Quest giver: Dallid",
+    "location": [6277, 104, -10],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Dallid", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "79eca20a-3b7a-48df-b325-01b027d35e1c",
+    "name": "Quest giver: Canir",
+    "location": [6274, 130, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Canir", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "df5ffdb6-02ad-470c-aae1-9aeca6f3545f",
+    "name": "Quest giver: Yellienir",
+    "location": [6257, 126, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Yellienir", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "1d03717a-34b1-4beb-ad00-dc75863476d2",
+    "name": "Quest giver: ElderOnallan",
+    "location": [6258, 108, -10],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "ElderOnallan", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "4d0fbbed-0cea-445c-8364-fd6db4c11eaa",
+    "name": "Quest giver: Aeluva",
+    "location": [7064, 349, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 3,
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Aeluva", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "8c0ad6e7-a974-4f52-9005-55b0c4989203",
+    "name": "Quest giver: Koole",
+    "location": [6257, 110, -10],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "Koole", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "34e5b886-77ae-41a3-9488-2475c19169d4",
+    "name": "Quest giver: Synaeva",
+    "location": [7064, 350, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 3,
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Synaeva", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "2b00c541-dfd8-4617-b57f-d0e4884b0269",
+    "name": "Quest giver: ElderBrae",
+    "location": [6266, 124, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "ElderBrae", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "65165ddb-55af-481e-96ee-e20114447be1",
+    "name": "Quest giver: LorekeeperBroolol",
+    "location": [7011, 375, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 5,
+    "walkingRange": 5,
+    "entries": [
+      { "name": "LorekeeperBroolol", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "c6972ae7-5557-4393-b3e8-1a11328b6951",
+    "name": "Quest giver: Emilio",
+    "location": [1447, 1664, 10],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 1444, "y1": 1661, "z1": 7, "x2": 1451, "y2": 1668, "z2": 16 },
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Emilio", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "7e39c143-0a85-43df-985f-5c4f1290998a",
+    "name": "Quest giver: Thalia",
+    "location": [3676, 1322, 21],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 3674, "y1": 1320, "z1": 20, "x2": 3679, "y2": 1325, "z2": 23 },
+    "walkingRange": 2,
+    "entries": [
+      { "name": "Thalia", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "6edfd5f3-5a8e-47b3-a3af-4c5b46e7dd33",
+    "name": "Quest giver: SamplesOfCorruptedWater",
+    "location": [6514, 874, 0],
+    "map": "Trammel",
+    "count": 5,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 6508, "y1": 872, "z1": -1, "x2": 6521, "y2": 876, "z2": 3 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "SamplesOfCorruptedWater", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "1ac63839-e6d5-4196-b3f0-fa8045e0b19a",
+    "name": "Quest giver: PrismaticCrystal",
+    "location": [6507, 94, 0],
+    "map": "Trammel",
+    "count": 1,
+    "minDelay": "00:01:00",
+    "maxDelay": "00:02:00",
+    "team": 0,
+    "homeRange": 0,
+    "walkingRange": 0,
+    "entries": [
+      { "name": "PrismaticCrystal", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "1d516883-bb3c-4a88-a6e3-9c637834fd56",
+    "name": "Quest giver: BatteredBucket",
+    "location": [6194, 98, 0],
+    "map": "Trammel",
+    "count": 4,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 6188, "y1": 95, "z1": -2, "x2": 6201, "y2": 102, "z2": 3 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "BatteredBucket", "maxCount": 4, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "3cb6ec05-8cea-44f5-8a45-980d6d99ce06",
+    "name": "Quest giver: BatteredBucket",
+    "location": [6256, 41, -10],
+    "map": "Trammel",
+    "count": 4,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 6251, "y1": 37, "z1": -11, "x2": 6261, "y2": 46, "z2": -7 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "BatteredBucket", "maxCount": 4, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "6db9de96-aa6a-4262-a21c-497616963af8",
+    "name": "Quest giver: BatteredBucket",
+    "location": [6361, 74, -20],
+    "map": "Trammel",
+    "count": 4,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 6355, "y1": 70, "z1": -21, "x2": 6367, "y2": 78, "z2": -16 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "BatteredBucket", "maxCount": 4, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "71a30010-be99-43fc-8a0d-923b76e550d3",
+    "name": "Quest giver: ArcaneDaemon",
+    "location": [6296, 470, -50],
+    "map": "Trammel",
+    "count": 6,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 6281, "y1": 455, "z1": -55, "x2": 6312, "y2": 486, "z2": -39 },
+    "walkingRange": 15,
+    "entries": [
+      { "name": "ArcaneDaemon", "maxCount": 6, "probability": 100 }
+    ]
+  }
+]

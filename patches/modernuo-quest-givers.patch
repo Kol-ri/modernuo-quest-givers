@@ -1,0 +1,96 @@
+diff --git a/Projects/UOContent/Engines/ML Quests/Definitions/Bedlam.cs b/Projects/UOContent/Engines/ML Quests/Definitions/Bedlam.cs
+index 4d49085fe..c37565c65 100644
+--- a/Projects/UOContent/Engines/ML Quests/Definitions/Bedlam.cs	
++++ b/Projects/UOContent/Engines/ML Quests/Definitions/Bedlam.cs	
+@@ -30,6 +30,7 @@ public class CulinaryCrisis : MLQuest
+     public CulinaryCrisis()
+     {
+         Activated = true;
++        HasRestartDelay = true; // QUEST-GIVERS: NPCs sell all it asks for
+         Title = 1074755; // Culinary Crisis
+         Description =
+             1074756; // You have NO idea how impossible this is.  Simply intolerable!  How can one expect an artiste' like me to create masterpieces of culinary delight without the best, fresh ingredients?  Ever since this whositwhatsit started this uproar, my thrice-daily produce deliveries have ended.  I can't survive another hour without produce!
+diff --git a/Projects/UOContent/Engines/ML Quests/MLQuest.cs b/Projects/UOContent/Engines/ML Quests/MLQuest.cs
+index d7470f828..e1f48fe66 100644
+--- a/Projects/UOContent/Engines/ML Quests/MLQuest.cs	
++++ b/Projects/UOContent/Engines/ML Quests/MLQuest.cs	
+@@ -68,6 +68,10 @@ public MLQuest()
+ 
+         public bool IsSkillTrainer => HasObjective<GainSkillObjective>();
+ 
++        // QUEST-GIVERS: true if no objective needs the giver itself, as an escort does.
++        public bool OutlivesGiver =>
++            Objectives.TrueForAll(o => o is KillObjective or CollectObjective or DeliverObjective or GainSkillObjective);
++
+         public bool RequiresCollection => HasObjective<CollectObjective>() || HasObjective<DeliverObjective>();
+ 
+         public virtual bool RecordCompletion => OneTimeOnly || HasRestartDelay;
+@@ -239,7 +243,8 @@ public virtual void OnPlayerDeath(MLQuestInstance instance)
+         {
+         }
+ 
+-        public virtual TimeSpan GetRestartDelay() => TimeSpan.FromSeconds(Utility.Random(1, 5) * 30);
++        // QUEST-GIVERS: an hour, not 30 to 150 seconds. Several of these quests ask only for cheap things NPCs sell.
++        public virtual TimeSpan GetRestartDelay() => TimeSpan.FromHours(1);
+ 
+         public static void Serialize(IGenericWriter writer, MLQuest quest)
+         {
+diff --git a/Projects/UOContent/Engines/ML Quests/MLQuestEntry.cs b/Projects/UOContent/Engines/ML Quests/MLQuestEntry.cs
+index abb108999..6afb2c19b 100644
+--- a/Projects/UOContent/Engines/ML Quests/MLQuestEntry.cs	
++++ b/Projects/UOContent/Engines/ML Quests/MLQuestEntry.cs	
+@@ -539,7 +539,9 @@ public static MLQuestInstance Deserialize(IGenericReader reader, int version, Pl
+ 
+             MLQuestInstance instance;
+ 
+-            if (quest != null && quester != null && pm != null)
++            // QUEST-GIVERS: without its giver ([QuestGivers remove, or a spawner made anew) a quest stays in the log, unless
++            // the giver is part of it. Dropped, it would leave the player's quest items marked for good.
++            if (quest != null && (quester != null || quest.OutlivesGiver) && pm != null)
+             {
+                 instance = quest.CreateInstance(quester, pm);
+                 instance.ClaimReward = claimReward;
+diff --git a/Projects/UOContent/Engines/ML Quests/MLQuestSystem.cs b/Projects/UOContent/Engines/ML Quests/MLQuestSystem.cs
+index 9e973b988..4e16b624b 100644
+--- a/Projects/UOContent/Engines/ML Quests/MLQuestSystem.cs	
++++ b/Projects/UOContent/Engines/ML Quests/MLQuestSystem.cs	
+@@ -334,8 +334,12 @@ out MLQuestInstance entry
+                     var instance = context.FindInstance(questEntry);
+ 
+                     if (instance != null && (instance.Quester == quester ||
+-                                             !questEntry.IsEscort && instance.QuesterType == questerType))
++                                             !questEntry.IsEscort && instance.QuesterType == questerType ||
++                                             instance.Quester == null))
+                     {
++                        // QUEST-GIVERS: loaded without its giver (MLQuestInstance.Deserialize), so anyone who gives it will do.
++                        instance.Quester ??= quester;
++
+                         entry = instance;
+                         quest = questEntry;
+                         return true;
+diff --git a/Projects/UOContent/Mobiles/BaseCreature.cs b/Projects/UOContent/Mobiles/BaseCreature.cs
+index db58ffdb3..4e6b2e810 100644
+--- a/Projects/UOContent/Mobiles/BaseCreature.cs
++++ b/Projects/UOContent/Mobiles/BaseCreature.cs
+@@ -4390,7 +4390,8 @@ public override void OnSectorActivate()
+ 
+         private void CheckShout(PlayerMobile pm, Point3D oldLocation)
+         {
+-            if (m_MLNextShout > Core.Now || pm.Hidden || !pm.Alive)
++            // QUEST-GIVERS: only for someone who can hear it. Anyone else would use up the shout.
++            if (pm.NetState == null || m_MLNextShout > Core.Now || pm.Hidden || !pm.Alive)
+             {
+                 return;
+             }
+diff --git a/Projects/UOContent/Mobiles/Vendors/SBInfo/SBFarmer.cs b/Projects/UOContent/Mobiles/Vendors/SBInfo/SBFarmer.cs
+index 9161490aa..54dd2f81b 100644
+--- a/Projects/UOContent/Mobiles/Vendors/SBInfo/SBFarmer.cs
++++ b/Projects/UOContent/Mobiles/Vendors/SBInfo/SBFarmer.cs
+@@ -33,6 +33,7 @@ public InternalBuyInfo()
+                 Add(new GenericBuyInfo(typeof(Lemon), 3, 20, 0x1728, 0));
+                 Add(new GenericBuyInfo(typeof(Lime), 3, 20, 0x172A, 0));
+                 Add(new GenericBuyInfo(typeof(Grapes), 3, 20, 0x9D1, 0));
++                Add(new GenericBuyInfo(typeof(Dates), 3, 20, 0x1727, 0)); // QUEST-GIVERS: for Culinary Crisis
+                 Add(new GenericBuyInfo(typeof(Apple), 3, 20, 0x9D0, 0));
+                 Add(new GenericBuyInfo(typeof(SheafOfHay), 2, 20, 0xF36, 0));
+             }

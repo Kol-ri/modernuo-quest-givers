@@ -1,0 +1,242 @@
+[
+  {
+    "$type": "Spawner",
+    "guid": "778217c7-a79d-47e9-a8d5-0143bf21a8da",
+    "name": "Quest giver: Kia",
+    "location": [87, 1640, 0],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 84, "y1": 1637, "z1": -2, "x2": 91, "y2": 1644, "z2": 6 },
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Kia", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "5205b751-0932-4e47-9f6c-fc5d1a51416d",
+    "name": "Quest giver: Nythalia",
+    "location": [91, 1639, 0],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 88, "y1": 1636, "z1": -2, "x2": 95, "y2": 1643, "z2": 6 },
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Nythalia", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "c679912f-a1f1-4525-b601-ba30aa9b9e95",
+    "name": "Quest giver: Emerillo",
+    "location": [90, 1639, 0],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 87, "y1": 1636, "z1": -2, "x2": 94, "y2": 1643, "z2": 6 },
+    "walkingRange": 3,
+    "entries": [
+      { "name": "Emerillo", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "cb2ced27-b2c2-46e1-a9fd-74a4ca2ca4d9",
+    "name": "Quest giver: Drithen",
+    "location": [1983, 1364, -80],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 1979, "y1": 1360, "z1": -83, "x2": 1988, "y2": 1369, "z2": -74 },
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Drithen", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "18fc248d-022a-4c04-bea6-7ba991e51f47",
+    "name": "Quest giver: Aernya",
+    "location": [2095, 1380, -90],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "homeRange": 4,
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Aernya", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "fe710a98-30d0-481b-a0a0-217304f28074",
+    "name": "Quest giver: Gorrow",
+    "location": [993, 512, -50],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 989, "y1": 508, "z1": -53, "x2": 998, "y2": 517, "z2": -44 },
+    "walkingRange": 4,
+    "entries": [
+      { "name": "Gorrow", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "b938b539-494e-4c66-a793-6b48148bba80",
+    "name": "Quest giver: MasterGnosos",
+    "location": [87, 1639, 0],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 84, "y1": 1636, "z1": -2, "x2": 91, "y2": 1643, "z2": 6 },
+    "walkingRange": 3,
+    "entries": [
+      { "name": "MasterGnosos", "maxCount": 1, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "fa0eb231-aade-4ac6-9eef-c71453432283",
+    "name": "Quest giver: MinotaurArtifact",
+    "location": [419, 1904, 0],
+    "map": "Malas",
+    "count": 5,
+    "minDelay": "00:10:00",
+    "maxDelay": "00:20:00",
+    "team": 0,
+    "spawnBounds": { "x1": 417, "y1": 1901, "z1": -1, "x2": 421, "y2": 1908, "z2": 3 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "MinotaurArtifact", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "c8301f8d-8fd5-468c-9c52-21c3e42f7333",
+    "name": "Quest giver: MinotaurArtifact",
+    "location": [397, 1905, 0],
+    "map": "Malas",
+    "count": 5,
+    "minDelay": "00:10:00",
+    "maxDelay": "00:20:00",
+    "team": 0,
+    "spawnBounds": { "x1": 393, "y1": 1902, "z1": -1, "x2": 401, "y2": 1909, "z2": 3 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "MinotaurArtifact", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "GroundItemSpawner",
+    "guid": "c0503b67-2414-4caf-89ad-ac4ca3694f2b",
+    "name": "Quest giver: MinotaurArtifact",
+    "location": [373, 1913, 0],
+    "map": "Malas",
+    "count": 5,
+    "minDelay": "00:10:00",
+    "maxDelay": "00:20:00",
+    "team": 0,
+    "spawnBounds": { "x1": 367, "y1": 1910, "z1": -1, "x2": 379, "y2": 1916, "z2": 4 },
+    "walkingRange": 0,
+    "entries": [
+      { "name": "MinotaurArtifact", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "616e5f86-1b07-4bf9-97d1-e2d03f760c77",
+    "name": "Quest giver: ElfBrigand",
+    "location": [1586, 1279, -90],
+    "map": "Malas",
+    "count": 5,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 1578, "y1": 1271, "z1": -100, "x2": 1595, "y2": 1288, "z2": -79 },
+    "walkingRange": 8,
+    "entries": [
+      { "name": "ElfBrigand", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "154c63e3-060f-4af7-9763-976c7dda4658",
+    "name": "Quest giver: ElfBrigand",
+    "location": [1666, 1508, -110],
+    "map": "Malas",
+    "count": 5,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 1658, "y1": 1500, "z1": -120, "x2": 1675, "y2": 1517, "z2": -99 },
+    "walkingRange": 8,
+    "entries": [
+      { "name": "ElfBrigand", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "ba77853c-8182-4c84-8805-9497f7bbdf5e",
+    "name": "Quest giver: ElfBrigand",
+    "location": [1398, 413, -90],
+    "map": "Malas",
+    "count": 5,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 1390, "y1": 405, "z1": -100, "x2": 1407, "y2": 422, "z2": -79 },
+    "walkingRange": 8,
+    "entries": [
+      { "name": "ElfBrigand", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "5361d7d3-c5a4-457c-aba7-514efc4f0a3e",
+    "name": "Quest giver: ElfBrigand",
+    "location": [2401, 621, -90],
+    "map": "Malas",
+    "count": 5,
+    "minDelay": "00:05:00",
+    "maxDelay": "00:10:00",
+    "team": 0,
+    "spawnBounds": { "x1": 2393, "y1": 613, "z1": -100, "x2": 2410, "y2": 630, "z2": -79 },
+    "walkingRange": 8,
+    "entries": [
+      { "name": "ElfBrigand", "maxCount": 5, "probability": 100 }
+    ]
+  },
+  {
+    "$type": "Spawner",
+    "guid": "fe1c1861-e06a-40e0-92d4-3a2b2c354421",
+    "name": "Quest giver: MasterTheophilus",
+    "location": [110, 1650, 0],
+    "map": "Malas",
+    "count": 1,
+    "minDelay": "00:10:00",
+    "maxDelay": "00:20:00",
+    "team": 0,
+    "spawnBounds": { "x1": 105, "y1": 1645, "z1": -2, "x2": 116, "y2": 1656, "z2": 6 },
+    "walkingRange": 5,
+    "entries": [
+      { "name": "MasterTheophilus", "maxCount": 1, "probability": 100 }
+    ]
+  }
+]
